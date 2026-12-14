@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.whoisgloom/ats-jobs-mcp",
+  "title": "ATS Jobs Scraper & MCP (Greenhouse, Lever, Ashby)",
+  "description": "Detect company ATS boards and search live open jobs on Greenhouse, Lever, Ashby & Workday.",
+  "version": "0.2.0",
+  "websiteUrl": "https://apify.com/neverbreak/ats-jobs-scraper",
+  "repository": {
+    "url": "https://github.com/whoisgloom/neverbreak-mcp-servers",
+    "source": "github",
+    "subfolder": "servers/ats-jobs-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://neverbreak--ats-jobs-scraper.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in Bearer format, e.g. 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

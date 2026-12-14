@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.whoisgloom/domain-tech-intel-mcp-server",
+  "title": "Domain, Tech Stack, DNS Security & WHOIS/RDAP MCP",
+  "description": "Zero-key domain intelligence: RDAP/WHOIS, DNS/SPF/DMARC audits, TLS headers & 50+ tech stack.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/neverbreak/domain-tech-intel-mcp-server",
+  "repository": {
+    "url": "https://github.com/whoisgloom/neverbreak-mcp-servers",
+    "source": "github",
+    "subfolder": "servers/domain-tech-intel-mcp-server"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://neverbreak--domain-tech-intel-mcp-server.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in Bearer format, e.g. 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.whoisgloom/sec-edgar-filings-mcp",
+  "title": "SEC EDGAR Filings Scraper & MCP Server",
+  "description": "Official SEC EDGAR 10-K, 10-Q, 8-K, Form 4 & 13F filings by ticker, CIK or form via MCP.",
+  "version": "0.3.0",
+  "websiteUrl": "https://apify.com/neverbreak/sec-edgar-filings",
+  "repository": {
+    "url": "https://github.com/whoisgloom/neverbreak-mcp-servers",
+    "source": "github",
+    "subfolder": "servers/sec-edgar-filings-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://neverbreak--sec-edgar-filings.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in Bearer format, e.g. 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.whoisgloom/gdelt-news-mcp",
+  "title": "GDELT Global News & Brand Sentiment MCP Server",
+  "description": "Search global GDELT 2.0 news and brand sentiment risk snapshots by keyword, country & tone.",
+  "version": "0.3.0",
+  "websiteUrl": "https://apify.com/neverbreak/gdelt-news",
+  "repository": {
+    "url": "https://github.com/whoisgloom/neverbreak-mcp-servers",
+    "source": "github",
+    "subfolder": "servers/gdelt-news-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://neverbreak--gdelt-news.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in Bearer format, e.g. 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
